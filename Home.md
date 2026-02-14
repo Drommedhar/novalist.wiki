@@ -1,0 +1,41 @@
+# Novalist — User Manual
+
+**Novalist** is a comprehensive novel-writing environment for [Obsidian](https://obsidian.md). It turns your vault into a full-featured writing workspace with structured character and location management, an interactive relationship map, a plot board, inline annotations, real-time statistics, multi-project support, a shared World Bible, and multi-format export — all without leaving Obsidian.
+
+---
+
+## Table of Contents
+
+### Getting Started
+- [[Getting Started]] — Installation, startup wizard, and creating your first project
+
+### Core Concepts
+- [[Multi-Project Support]] — Managing multiple novel projects in a single vault
+- [[World Bible]] — Sharing characters, locations, and images across projects
+- [[Project Explorer]] — Navigating chapters, characters, and locations
+
+### Characters & Locations
+- [[Characters]] — Creating characters, the character sheet, physical attributes, relationships, and chapter overrides
+- [[Locations]] — Creating locations and the location sheet
+- [[Entity Templates]] — Controlling the structure of new character and location files
+
+### Story Structure
+- [[Chapters, Scenes, and Acts]] — Organizing your manuscript with chapters, scenes, and acts
+- [[Plot Board]] — Visual story-mapping with board and table views
+
+### Writing Tools
+- [[Context Sidebar]] — Chapter-aware reference panel
+- [[Character Map]] — Interactive relationship graph
+- [[Inline Annotations]] — Google Docs-style comment threads
+- [[Focus Peek]] — Hover cards for characters and locations
+- [[Statistics Panel]] — Real-time writing metrics and goal tracking
+- [[Smart Quotes]] — Automatic typographic replacements
+- [[Toolbar]] — One-click access to all major actions
+
+### Output
+- [[Export]] — Exporting to EPUB, DOCX, and Markdown
+
+### Reference
+- [[Settings Reference]] — Complete list of all configurable settings
+- [[Commands Reference]] — All command-palette entries
+- [[Tips and Workflows]] — Practical advice for getting the most out of Novalist

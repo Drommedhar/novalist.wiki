@@ -1,0 +1,47 @@
+# Commands Reference
+
+All Novalist commands are available through the Obsidian command palette (`Ctrl/Cmd+P`). Each command is prefixed with **Novalist:**.
+
+## Project Management
+
+| Command | Description |
+|---|---|
+| Initialize novel project structure | Create or recreate the project folder tree (Characters, Locations, Chapters, Images) |
+| Switch project | Open a modal to switch between registered projects |
+| Rename active project | Rename the active project and its vault folder |
+
+## Entity Creation
+
+| Command | Description |
+|---|---|
+| Add new character | Open the character creation modal |
+| Add new location | Open the location creation modal |
+| Add new chapter | Open the chapter creation modal |
+| Add new scene | Add a scene heading (`## heading`) to the current chapter |
+
+## Views
+
+| Command | Description |
+|---|---|
+| Open custom explorer | Open the project explorer panel (Chapters / Characters / Locations tabs) |
+| Open context sidebar | Open the chapter context sidebar |
+| Open character map | Open the interactive relationship graph |
+| Open plot board | Open the plot planning board |
+| Export novel | Open the export view |
+
+## Sheet Views
+
+| Command | Description |
+|---|---|
+| Open character sheet view | View the active character file as a structured form |
+| Open location sheet view | View the active location file as a structured form |
+
+## Notes
+
+- **Add new scene** requires a chapter file to be open in the editor.
+- **Open character sheet view** requires a character file to be the active file.
+- **Open location sheet view** requires a location file to be the active file.
+
+---
+
+**Next:** [[Tips and Workflows]] — Practical advice for getting the most out of Novalist

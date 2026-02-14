@@ -1,0 +1,103 @@
+# Tips and Workflows
+
+Practical advice for getting the most out of Novalist.
+
+## Setting Up a New Novel
+
+1. Run the **Startup Wizard** (or re-run it from the command palette).
+2. Choose your dialogue language for smart quotes.
+3. Create your main characters first — even minimal entries (name + role) are useful because the sidebar and focus peek will pick them up.
+4. Add a few locations to flesh out your world.
+5. Create your first chapter and start writing.
+
+## Organizing a Series
+
+For a book series with recurring characters and locations:
+
+1. Enable the **World Bible** (Settings → Projects → World Bible).
+2. Click **Initialize World Bible folders** to create the shared folder structure.
+3. Place shared characters and locations in the World Bible using the **Add to World Bible** toggle during creation.
+4. Create a separate project for each book.
+5. Each book project automatically sees all World Bible entities in the explorer, sidebar, and character map.
+
+## Using Chapter Overrides Effectively
+
+Character overrides are powerful for tracking character evolution:
+
+- **Act-level overrides** — use for broad changes that span multiple chapters (e.g., a character's allegiance shifts in Act 2).
+- **Chapter-level overrides** — use for specific events (e.g., a character gets injured in Chapter 7).
+- **Scene-level overrides** — use for precise moments (e.g., a character's appearance changes mid-chapter during a transformation scene).
+
+The cascade (scene → chapter → act → base) means you only need to override the fields that actually change.
+
+## Plot Board Workflows
+
+### Outlining
+
+1. Start in **Board view** with acts as swim lanes.
+2. Add note columns like "Conflict", "Resolution", "Emotional Arc".
+3. Create chapters as cards and fill in notes.
+4. Use **labels** to tag subplots (e.g., "Romance", "Mystery", "Character Arc").
+5. Use **colors** to visually group related chapters.
+
+### During Writing
+
+1. Switch to **Table view** for a spreadsheet-like overview.
+2. Track scenes within each chapter as sub-rows.
+3. The **Context Sidebar** shows your plot board notes inline when you open a chapter, so your planning is always visible.
+
+## Daily Writing Practice
+
+1. Set a **daily word goal** in Settings (e.g., 1,000 words).
+2. The statistics panel shows your daily progress as a percentage.
+3. Novalist tracks your history for the last 30 days.
+4. Set a **project word goal** to see overall progress toward your manuscript target.
+
+## Using Templates for Different Character Types
+
+Create templates for recurring character patterns:
+
+- **Main character template** — all fields, all sections, chapter overrides enabled.
+- **Minor character template** — only Name, Gender, Role, and a "Notes" section. No images, no overrides.
+- **Fantasy character template** — standard fields plus custom properties like "Species" (Enum), "Magic Level" (Integer), "Date of Ascension" (Timespan).
+
+Set the most-used template as **active** so it is pre-selected in the creation modal.
+
+## Keyboard-Centric Workflow
+
+Minimize mouse usage:
+
+1. `Ctrl/Cmd+P` → type "Novalist" to see all commands.
+2. Use "Add new character", "Add new chapter", "Switch project", etc. directly from the palette.
+3. Smart quotes work automatically — just type `'` and Novalist handles the rest.
+4. `Ctrl/Cmd+Enter` in plot board table cells to commit edits.
+
+## Annotations for Self-Editing
+
+Use inline annotations as a self-editing tool:
+
+1. Write your first draft freely.
+2. On a second pass, select passages and add comments like "Tighten this dialogue", "Research needed", "Foreshadowing for Ch. 12".
+3. Address comments systematically and **resolve** them as you go.
+4. Resolved threads are dimmed but preserved, giving you a history of your editing process.
+
+## Working with Dates and Timespans
+
+If your story has a timeline:
+
+1. Set **dates on chapters** (right-click → Edit chapter → Date field).
+2. Set **dates on scenes** for more precision.
+3. Use the **Birthdate age mode** on character templates — characters' ages are computed automatically relative to the chapter or scene date.
+4. Use **Timespan custom properties** to track time-dependent attributes (e.g., "Days since imprisonment", "Years of training").
+
+## Entity Linkification
+
+In Obsidian's **reading/preview mode**, character and location names are automatically rendered as styled, clickable links. The entity index updates as your vault changes. This makes your manuscript interactive when reviewing it in preview mode.
+
+## Automatic Image Organization
+
+When you paste or drop an image into a project file, Novalist automatically moves it to your configured `Images/` folder. It handles name collisions and preserves link integrity, keeping your project folder tidy.
+
+---
+
+**Back to:** [[Home]]
