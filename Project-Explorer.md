@@ -42,6 +42,7 @@ Characters are grouped by role with collapsible sections (e.g., Protagonist, Ant
 - **Drag between groups** — Drag a character to a different role group to reassign their role.
 - **Multi-select** — Hold `Ctrl` or `Shift` and click to select multiple characters.
 - **Gender badges** — Each character shows a gender badge with configurable colors (set in Settings → Gender colors).
+- **Property filter** — A search bar at the top lets you filter characters by any built-in or custom property. Type a query in `Key: Value` format (e.g. `Eye Color: Blue`, `Role: Protagonist`). Omit the value to list all characters where the property is set. Results update as you type.
 
 ### Context Menu (Right-Click)
 
@@ -54,6 +55,7 @@ A simple navigable list of all location files.
 
 - **Click** to open a location in its sheet view.
 - **Right-click** to delete or move the location.
+- **Property filter** — The same filter bar is available here, supporting built-in fields like `Type` and any custom properties (e.g. `Type: Tavern`).
 
 ---
 

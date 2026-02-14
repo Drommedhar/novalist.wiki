@@ -94,6 +94,21 @@ If your story has a timeline:
 
 In Obsidian's **reading/preview mode**, character and location names are automatically rendered as styled, clickable links. The entity index updates as your vault changes. This makes your manuscript interactive when reviewing it in preview mode.
 
+## Finding Entities by Property
+
+Use the **property filter** in the Characters or Locations tab of the Explorer to search across all entity files:
+
+- Type `Eye Color: Blue` to list all characters with blue eyes.
+- Type `Role: Protagonist` to find protagonists.
+- Type `Type: Tavern` in the Locations tab to find taverns.
+- Type just the key (e.g. `Build`) to list all entities that have that property set, regardless of value.
+
+The filter matches built-in fields (name, gender, role, eye color, etc.) and any custom properties defined through templates.
+
+## Spotting Absent Characters
+
+Open any chapter and look at the **Mention Frequency** section in the Context Sidebar. Each character mentioned in the current chapter is shown with a heatmap row across all chapters. A warning badge appears when a character has been absent for three or more consecutive chapters, helping you identify potential continuity issues.
+
 ## Automatic Image Organization
 
 When you paste or drop an image into a project file, Novalist automatically moves it to your configured `Images/` folder. It handles name collisions and preserves link integrity, keeping your project folder tidy.

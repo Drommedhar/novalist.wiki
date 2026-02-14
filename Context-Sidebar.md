@@ -38,6 +38,17 @@ When your cursor is inside a scene (an `## heading` section), the sidebar:
 
 When the plot board has data for the current chapter, the sidebar also shows filled plot board columns inline — giving you context about your planned notes without switching to the plot board.
 
+## Mention Frequency
+
+Below the plot board section, the sidebar displays a **Mention Frequency** heatmap for every character mentioned in the current chapter. Each row shows one character and a grid of colored cells — one per chapter in the project:
+
+- **Filled cells** (accent color) indicate the character is mentioned in that chapter.
+- **Empty cells** (border color) indicate the character is absent.
+- The **current chapter** cell is outlined for orientation.
+- A **warning badge** appears next to the character name when they have been absent for three or more consecutive chapters, helping you spot characters who may have been forgotten.
+
+The graph is read-only and updates whenever you open a different chapter or the vault changes.
+
 ## Quick Actions
 
 The sidebar includes an **actions section** with buttons for:
