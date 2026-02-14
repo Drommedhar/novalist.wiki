@@ -42,7 +42,7 @@ Click the **pin button** (📌) to keep the card visible while you continue writ
 
 ## Resizing
 
-The peek card is resizable by dragging its edges. The size is remembered across sessions.
+The peek card is resizable by dragging its edges. It opens with a stable default size, remembers your custom size across sessions, and inherits the current editor font size. Resizing changes only layout dimensions; it does not scale text size. The section content area expands to fill available height as the card is resized.
 
 ---
 
