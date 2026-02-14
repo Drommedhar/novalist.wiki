@@ -9,6 +9,7 @@ All Novalist settings are accessible via **Settings → Novalist**.
 | Active project | Select which project to work on | First project |
 | Novalist root folder | Optional subfolder inside the vault where all Novalist folders are placed. Leave empty to use the vault root. | _(empty)_ |
 | World Bible folder | Root folder for shared entities across projects | `WorldBible` |
+| Focus Peek size | Button that clears saved Focus Peek card dimensions and restores default size on next open | Default card size |
 
 ## Folder Structure
 

@@ -44,6 +44,8 @@ Click the **pin button** (📌) to keep the card visible while you continue writ
 
 The peek card is resizable by dragging its edges. It opens with a stable default size, remembers your custom size across sessions, and inherits the current editor font size. Resizing changes only layout dimensions; it does not scale text size. The section content area expands to fill available height as the card is resized.
 
+If you want to clear the saved custom size, use **Settings → Novalist → Focus Peek size → Reset size**.
+
 ---
 
 **Next:** [[Statistics Panel]] — Real-time writing metrics and goal tracking
