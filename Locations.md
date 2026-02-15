@@ -54,4 +54,4 @@ User-defined Markdown sections for detailed notes, history, atmosphere descripti
 
 ---
 
-**Next:** [[Entity Templates]] — Controlling the structure of new character and location files
+**Next:** [[Items]] — Tracking significant objects and artifacts

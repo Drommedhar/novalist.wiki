@@ -1,6 +1,6 @@
 # World Bible
 
-A World Bible is a shared folder whose characters, locations, and images are available to **every project** in the vault. It is useful for book series or shared-universe stories where multiple projects reference the same cast and setting.
+A World Bible is a shared folder whose characters, locations, items, lore, and images are available to **every project** in the vault. It is useful for book series or shared-universe stories where multiple projects reference the same cast and setting.
 
 ## Setup
 
@@ -8,13 +8,13 @@ The World Bible is enabled by default with the folder name `WorldBible`.
 
 1. Go to **Settings → Novalist → Projects → World Bible**.
 2. Configure the folder path (or leave the default).
-3. Click **Initialize World Bible folders** to create the sub-folder structure (`Characters/`, `Locations/`, `Images/`).
+3. Click **Initialize World Bible folders** to create the sub-folder structure (`Characters/`, `Locations/`, `Items/`, `Lore/`, `Images/`).
 
 To disable the World Bible, clear the folder path field.
 
 ## Adding Entities to the World Bible
 
-When creating a character or location, toggle **Add to World Bible** in the creation modal. The entity file is placed in the World Bible folder instead of the current project folder.
+When creating a character, location, item, or lore entry, toggle **Add to World Bible** in the creation modal. The entity file is placed in the World Bible folder instead of the current project folder.
 
 ## Moving Entities
 

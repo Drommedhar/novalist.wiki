@@ -1,6 +1,6 @@
 # Project Explorer
 
-The project explorer is a specialized file explorer in the left panel with three tabs: **Chapters**, **Characters**, and **Locations**. Open it from the toolbar, ribbon icon, or the command palette (**Novalist: Open custom explorer**).
+The project explorer is a specialized file explorer in the left panel with five tabs: **Chapters**, **Characters**, **Locations**, **Items**, and **Lore**. Open it from the toolbar, ribbon icon, or the command palette (**Novalist: Open custom explorer**).
 
 ## Chapters Tab
 
@@ -56,6 +56,22 @@ A simple navigable list of all location files.
 - **Click** to open a location in its sheet view.
 - **Right-click** to delete or move the location.
 - **Property filter** — The same filter bar is available here, supporting built-in fields like `Type` and any custom properties (e.g. `Type: Tavern`).
+
+## Items Tab
+
+A navigable list of all item/artifact files across the project and World Bible.
+
+- **Click** to open an item in its sheet view.
+- **Right-click** to delete or move the item.
+- **Property filter** — Filter by built-in fields like `Type` or any custom properties.
+
+## Lore Tab
+
+A navigable list of all lore/encyclopedia entries.
+
+- **Click** to open a lore entry in its sheet view.
+- **Right-click** to delete or move the entry.
+- **Property filter** — Filter by built-in fields like `Category` or any custom properties.
 
 ---
 

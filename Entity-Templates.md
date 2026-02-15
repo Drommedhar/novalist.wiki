@@ -1,12 +1,12 @@
 # Entity Templates
 
-Templates control the structure of new character and location files. Each template defines which fields, sections, images, relationships, and custom properties are included when an entity is created.
+Templates control the structure of new character, location, item, and lore files. Each template defines which fields, sections, images, relationships, and custom properties are included when an entity is created.
 
 ## Overview
 
-A built-in **Default** template ships with all standard fields enabled. You can create additional templates for different character archetypes or location types.
+A built-in **Default** template ships with all standard fields enabled. You can create additional templates for different character archetypes, location types, item categories, or lore entry types.
 
-Templates are managed in **Settings → Novalist → Character templates** and **Settings → Novalist → Location templates**.
+Templates are managed in **Settings → Novalist → Character templates**, **Location templates**, **Item templates**, and **Lore templates**.
 
 ## Character Templates
 
@@ -36,11 +36,35 @@ A location template configures:
 | Custom properties | Typed property definitions |
 | Sections | Free-form Markdown sections |
 
+## Item Templates
+
+An item template configures:
+
+| Option | Description |
+|---|---|
+| Fields | Which standard fields to include (Type, Description, Origin) |
+| Default values | Pre-filled values for each field |
+| Images | Whether to include the images section |
+| Custom properties | Typed property definitions |
+| Sections | Free-form Markdown sections |
+
+## Lore Templates
+
+A lore template configures:
+
+| Option | Description |
+|---|---|
+| Fields | Which standard fields to include (Category, Description) |
+| Default values | Pre-filled values for each field |
+| Images | Whether to include the images section |
+| Custom properties | Typed property definitions |
+| Sections | Free-form Markdown sections |
+
 ## Managing Templates
 
 ### Creating a Template
 
-1. Go to **Settings → Character templates** (or Location templates).
+1. Go to **Settings → Character templates** (or Location / Item / Lore templates).
 2. Click **Add template**.
 3. Enter a name and configure fields, properties, and sections.
 4. Click **Save**.

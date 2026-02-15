@@ -10,6 +10,7 @@ All Novalist settings are accessible via **Settings → Novalist**.
 | Novalist root folder | Optional subfolder inside the vault where all Novalist folders are placed. Leave empty to use the vault root. | _(empty)_ |
 | World Bible folder | Root folder for shared entities across projects | `WorldBible` |
 | Focus Peek size | Button that clears saved Focus Peek card dimensions and restores default size on next open | Default card size |
+| Auto-reveal Novalist Explorer | Automatically switch the left sidebar to the Novalist Explorer when opening a project file. Disable this to keep another sidebar panel active. | On |
 
 ## Folder Structure
 
@@ -20,6 +21,8 @@ These settings define the subfolder names used within each project folder.
 | Project path | Root vault folder for the novel project | `NovelProject` |
 | Character folder | Subfolder name for character files | `Characters` |
 | Location folder | Subfolder name for location files | `Locations` |
+| Item folder | Subfolder name for item/artifact files | `Items` |
+| Lore folder | Subfolder name for lore/encyclopedia files | `Lore` |
 | Chapter folder | Subfolder name for chapter files | `Chapters` |
 | Image folder | Subfolder name for project images | `Images` |
 
@@ -61,8 +64,12 @@ See [[Statistics Panel]] for details on goal tracking.
 |---|---|---|
 | Character templates | Define which fields, sections, and options new character files include | One built-in `Default` template |
 | Location templates | Define which fields, sections, and options new location files include | One built-in `Default` template |
+| Item templates | Define which fields, sections, and options new item files include | One built-in `Default` template |
+| Lore templates | Define which fields, sections, and options new lore files include | One built-in `Default` template |
 | Active character template | Pre-selected template when creating a character | `Default` |
 | Active location template | Pre-selected template when creating a location | `Default` |
+| Active item template | Pre-selected template when creating an item | `Default` |
+| Active lore template | Pre-selected template when creating a lore entry | `Default` |
 
 See [[Entity Templates]] for details on creating and managing templates.
 

@@ -12,6 +12,8 @@ The toolbar is organized into three groups:
 |---|---|
 | Character | Opens the Add Character modal |
 | Location | Opens the Add Location modal |
+| Item | Opens the Add Item modal |
+| Lore | Opens the Add Lore modal |
 | Chapter | Opens the Add Chapter modal |
 
 ### Views Group
@@ -22,6 +24,7 @@ The toolbar is organized into three groups:
 | Sidebar | Opens the Context Sidebar |
 | Map | Opens the Character Map |
 | Plot Board | Opens the Plot Board |
+| Gallery | Opens the Image Gallery |
 | Export | Opens the Export view |
 
 ### Status Group

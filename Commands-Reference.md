@@ -6,7 +6,7 @@ All Novalist commands are available through the Obsidian command palette (`Ctrl/
 
 | Command | Description |
 |---|---|
-| Initialize novel project structure | Create or recreate the project folder tree (Characters, Locations, Chapters, Images) |
+| Initialize novel project structure | Create or recreate the project folder tree (Characters, Locations, Items, Lore, Chapters, Images) |
 | Switch project | Open a modal to switch between registered projects |
 | Rename active project | Rename the active project and its vault folder |
 
@@ -16,6 +16,8 @@ All Novalist commands are available through the Obsidian command palette (`Ctrl/
 |---|---|
 | Add new character | Open the character creation modal |
 | Add new location | Open the location creation modal |
+| Add new item | Open the item/artifact creation modal |
+| Add new lore entry | Open the lore/encyclopedia creation modal |
 | Add new chapter | Open the chapter creation modal |
 | Add new scene | Add a scene heading (`## heading`) to the current chapter |
 
@@ -23,7 +25,7 @@ All Novalist commands are available through the Obsidian command palette (`Ctrl/
 
 | Command | Description |
 |---|---|
-| Open custom explorer | Open the project explorer panel (Chapters / Characters / Locations tabs) |
+| Open custom explorer | Open the project explorer panel (Chapters / Characters / Locations / Items / Lore tabs) |
 | Open context sidebar | Open the chapter context sidebar |
 | Open character map | Open the interactive relationship graph |
 | Open plot board | Open the plot planning board |
@@ -35,12 +37,17 @@ All Novalist commands are available through the Obsidian command palette (`Ctrl/
 |---|---|
 | Open character sheet view | View the active character file as a structured form |
 | Open location sheet view | View the active location file as a structured form |
+| Open item sheet view | View the active item file as a structured form |
+| Open lore sheet view | View the active lore file as a structured form |
+| Open image gallery | Browse all project images in a grid or list view |
 
 ## Notes
 
 - **Add new scene** requires a chapter file to be open in the editor.
 - **Open character sheet view** requires a character file to be the active file.
 - **Open location sheet view** requires a location file to be the active file.
+- **Open item sheet view** requires an item file to be the active file.
+- **Open lore sheet view** requires a lore file to be the active file.
 
 ---
 

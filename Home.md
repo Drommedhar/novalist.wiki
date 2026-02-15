@@ -17,7 +17,9 @@
 ### Characters & Locations
 - [[Characters]] — Creating characters, the character sheet, physical attributes, relationships, and chapter overrides
 - [[Locations]] — Creating locations and the location sheet
-- [[Entity Templates]] — Controlling the structure of new character and location files
+- [[Items]] — Tracking significant objects and artifacts
+- [[Lore]] — Encyclopedia entries for organizations, cultures, and history
+- [[Entity Templates]] — Controlling the structure of new entity files
 
 ### Story Structure
 - [[Chapters, Scenes, and Acts]] — Organizing your manuscript with chapters, scenes, and acts
@@ -26,6 +28,7 @@
 ### Writing Tools
 - [[Context Sidebar]] — Chapter-aware reference panel
 - [[Character Map]] — Interactive relationship graph
+- [[Image Gallery]] — Central view for browsing project images
 - [[Inline Annotations]] — Google Docs-style comment threads
 - [[Focus Peek]] — Hover cards for characters and locations
 - [[Statistics Panel]] — Real-time writing metrics and goal tracking

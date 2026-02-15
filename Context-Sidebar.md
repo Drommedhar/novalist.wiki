@@ -1,11 +1,11 @@
 # Context Sidebar
 
-The context sidebar is a right-panel view that updates automatically when you open a chapter file. It provides at-a-glance reference information about the characters and locations mentioned in the current chapter. Open it from the toolbar, ribbon icon, or command palette (**Novalist: Open context sidebar**).
+The context sidebar is a right-panel view that updates automatically when you open a chapter file. It provides at-a-glance reference information about the characters, locations, items, and lore entries mentioned in the current chapter. Open it from the toolbar, ribbon icon, or command palette (**Novalist: Open context sidebar**).
 
 ## How It Works
 
 1. **Open a chapter file** in the editor.
-2. The sidebar **scans the chapter text** for mentions of your characters and locations.
+2. The sidebar **scans the chapter text** for mentions of your characters, locations, items, and lore entries.
 3. It displays **cards** with key details for each mentioned entity.
 
 ## Character Cards
@@ -25,6 +25,18 @@ Character data reflects the **full override cascade**: scene → chapter → act
 
 Each detected location shows:
 - Type
+- Description
+
+## Item Cards
+
+Each detected item/artifact shows:
+- Type
+- Description
+
+## Lore Cards
+
+Each detected lore entry shows:
+- Category
 - Description
 
 ## Scene Awareness
