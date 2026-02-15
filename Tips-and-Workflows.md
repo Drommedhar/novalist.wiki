@@ -81,6 +81,17 @@ Use inline annotations as a self-editing tool:
 3. Address comments systematically and **resolve** them as you go.
 4. Resolved threads are dimmed but preserved, giving you a history of your editing process.
 
+## Snapshotting Before Rewrites
+
+Use chapter snapshots as a safety net when making large changes:
+
+1. Open the chapter you are about to rewrite.
+2. Run **Novalist: Snapshot chapter** or right-click the chapter in the explorer → **Snapshot**.
+3. Give it a descriptive name like "Before restructuring" or "Pre-edit v2".
+4. Make your edits freely.
+5. If you want to review what changed, open **View Snapshots**, select the snapshot, and click **Compare** to see a side-by-side diff.
+6. If the rewrite did not work out, click **Restore** to revert to the snapshot content.
+
 ## Working with Dates and Timespans
 
 If your story has a timeline:

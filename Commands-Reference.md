@@ -20,6 +20,8 @@ All Novalist commands are available through the Obsidian command palette (`Ctrl/
 | Add new lore entry | Open the lore/encyclopedia creation modal |
 | Add new chapter | Open the chapter creation modal |
 | Add new scene | Add a scene heading (`## heading`) to the current chapter |
+| Snapshot chapter | Save a named snapshot of the current chapter |
+| View chapter snapshots | List, compare, restore, or delete snapshots for the current chapter |
 
 ## Views
 
@@ -44,6 +46,8 @@ All Novalist commands are available through the Obsidian command palette (`Ctrl/
 ## Notes
 
 - **Add new scene** requires a chapter file to be open in the editor.
+- **Snapshot chapter** requires a chapter file to be open in the editor.
+- **View chapter snapshots** requires a chapter file to be open in the editor.
 - **Open character sheet view** requires a character file to be the active file.
 - **Open location sheet view** requires a location file to be the active file.
 - **Open item sheet view** requires an item file to be the active file.

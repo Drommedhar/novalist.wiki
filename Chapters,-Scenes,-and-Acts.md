@@ -109,4 +109,4 @@ Character sheet overrides can target an act. An act-level override applies to al
 
 ---
 
-**Next:** [[Plot Board]] — Visual story-mapping with board and table views
+**Next:** [[Chapter Snapshots]] — Versioning chapters before rewrites with side-by-side comparison
