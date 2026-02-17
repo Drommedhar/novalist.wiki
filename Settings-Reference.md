@@ -82,6 +82,39 @@ See [[Entity Templates]] for details on creating and managing templates.
 
 Role and gender colors appear in the explorer badges, character map nodes, and other UI elements. Colors are auto-discovered as you create characters with new roles or genders. Use **Restore default color** to reset a color to its automatic value.
 
+## AI Assistant
+
+| Setting | Description | Default |
+|---|---|---|
+| Enable AI Assistant | Master toggle for all AI features | Off |
+| Provider | LLM backend — `Ollama (local)` or `GitHub Copilot` | `Ollama (local)` |
+| Analysis mode | `Per paragraph` (incremental caching) or `Whole chapter` (single prompt) | `Per paragraph` |
+
+### Ollama Settings
+
+| Setting | Description | Default |
+|---|---|---|
+| Server URL | Ollama API server address | `http://127.0.0.1:11434` |
+| Model | Model to use for analysis and chat (auto-populated from server) | _(none)_ |
+| Auto-manage model | Automatically load/unload the model when Novalist starts and stops | On |
+
+### GitHub Copilot Settings
+
+| Setting | Description | Default |
+|---|---|---|
+| Copilot CLI path | Path to the `copilot` executable | `copilot` |
+| Copilot model | Model to use (leave empty for default) | _(default)_ |
+
+### Analysis Checks
+
+| Setting | Description | Default |
+|---|---|---|
+| Check references | Detect indirect entity mentions (pronouns, nicknames, relationship terms) | On |
+| Check inconsistencies | Detect contradictions between text and entity data | On |
+| Check suggestions | Detect unregistered entities that could be added | On |
+
+See [[AI Assistant]] for details on setting up each provider.
+
 ---
 
 **Next:** [[Commands Reference]] — All command-palette entries

@@ -36,6 +36,9 @@
 - [[Smart Quotes]] — Automatic typographic replacements
 - [[Toolbar]] — One-click access to all major actions
 
+### AI
+- [[AI Assistant]] — Chapter analysis, consistency checking, entity detection, and interactive writing chat powered by Ollama or GitHub Copilot
+
 ### Output
 - [[Export]] — Exporting to EPUB, DOCX, and Markdown
 

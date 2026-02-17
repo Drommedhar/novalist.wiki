@@ -43,6 +43,14 @@ All Novalist commands are available through the Obsidian command palette (`Ctrl/
 | Open lore sheet view | View the active lore file as a structured form |
 | Open image gallery | Browse all project images in a grid or list view |
 
+## AI Assistant
+
+| Command | Description |
+|---|---|
+| Analyse chapter with AI | Run AI analysis on the current chapter for references, inconsistencies, and suggestions |
+| Analyse full story with AI | Run AI analysis across all chapters sequentially |
+| Open AI chat | Open the interactive AI chat sidebar |
+
 ## Notes
 
 - **Add new scene** requires a chapter file to be open in the editor.
@@ -52,6 +60,9 @@ All Novalist commands are available through the Obsidian command palette (`Ctrl/
 - **Open location sheet view** requires a location file to be the active file.
 - **Open item sheet view** requires an item file to be the active file.
 - **Open lore sheet view** requires a lore file to be the active file.
+- **Analyse chapter with AI** requires the AI Assistant to be enabled and a chapter file to be open.
+- **Analyse full story with AI** requires the AI Assistant to be enabled.
+- **Open AI chat** requires the AI Assistant to be enabled.
 
 ---
 

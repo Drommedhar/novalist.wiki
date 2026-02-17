@@ -105,6 +105,42 @@ If your story has a timeline:
 
 In Obsidian's **reading/preview mode**, character and location names are automatically rendered as styled, clickable links. The entity index updates as your vault changes. This makes your manuscript interactive when reviewing it in preview mode.
 
+## AI-Assisted Writing Workflows
+
+### Setting Up AI Analysis
+
+1. Enable the AI Assistant in **Settings → Novalist → AI Assistant**.
+2. Choose your provider:
+   - **Ollama**: install [Ollama](https://ollama.com), pull a model (`ollama pull llama3`), and select it in the model dropdown.
+   - **GitHub Copilot**: install the Copilot CLI and verify it in settings.
+3. Open a chapter and click the **AI Analyse** button in the toolbar, or use the **Re-analyse** button in the context sidebar.
+
+### Catching Inconsistencies Early
+
+1. Enable **Auto-analyse** in the context sidebar's AI section.
+2. As you write, the AI re-analyses the chapter 5 seconds after each edit.
+3. Inconsistencies appear as **wavy red underlines** in the editor — hover to see details.
+4. Fix the issue in your text or update the entity data, then dismiss the finding.
+
+### Using AI Chat for Brainstorming
+
+1. Open the AI Chat from the toolbar or command palette.
+2. The AI automatically has context about all your characters, locations, items, lore, and the current chapter.
+3. Ask for plot suggestions, dialogue ideas, or character development advice.
+4. The AI can propose direct edits to your chapter — changes are applied automatically.
+5. Use **Clear chat** to start a new conversation thread.
+
+### Full Story Review
+
+1. Run **Analyse full story with AI** from the toolbar or command palette.
+2. The AI checks every chapter for inconsistencies and unregistered entity suggestions.
+3. Review findings grouped by chapter in the results modal.
+4. Click **Create** on suggestion findings to add missing entities directly from the results.
+
+### Discovering Unlinked References
+
+After analysis, reference findings identify places where characters are mentioned indirectly (e.g., "his wife", "the old man", "Captain"). Click **Insert wikilink** to convert these into proper `[[Character Name]]` links, improving your manuscript's cross-referencing.
+
 ## Finding Entities by Property
 
 Use the **property filter** in the Characters or Locations tab of the Explorer to search across all entity files:

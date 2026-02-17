@@ -35,10 +35,22 @@ The toolbar is organized into three groups:
 
 The status dropdown is **only visible** when you are editing a chapter file. It shows the current status icon and label, and lets you select a new status from the five options (Outline, First Draft, Revised, Edited, Final).
 
+### AI Group
+
+The AI group is **only visible** when the AI Assistant is enabled in settings.
+
+| Button | Action |
+|---|---|
+| AI Analyse | Run AI analysis on the current chapter |
+| Full Story | Run AI analysis across all chapters |
+| Chat | Open the AI Chat sidebar |
+
+See [[AI Assistant]] for details on each feature.
+
 ## Collapse / Expand
 
 The toolbar can be collapsed to save space using the collapse button. Click again to expand.
 
 ---
 
-**Next:** [[Export]] — Exporting to EPUB, DOCX, and Markdown
+**Next:** [[AI Assistant]] — Chapter analysis, consistency checking, and AI chat

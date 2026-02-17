@@ -1,0 +1,136 @@
+# AI Assistant
+
+Novalist integrates with local and cloud LLMs to provide chapter analysis, entity detection, consistency checking, and an interactive writing chat. All AI features are opt-in and disabled by default.
+
+> **Disclaimer**: While Novalist provides a bridge to LLMs, it neither condones nor condemns the use of AI in writing. Any changes made by AI must be reviewed and checked. Novalist is not responsible for anything that happens as a result of using this feature.
+
+## Providers
+
+Two LLM backends are supported:
+
+| Provider | Description |
+|---|---|
+| **Ollama (local)** | Connects to a local [Ollama](https://ollama.com) server via HTTP. Models run entirely on your machine. |
+| **GitHub Copilot** | Uses the Copilot CLI over the Agent Client Protocol (ACP). Requires a GitHub Copilot subscription and the `copilot` CLI installed. |
+
+Select a provider in **Settings → Novalist → AI Assistant → Provider**.
+
+## Chapter Analysis
+
+Analyse a single chapter for entity references, inconsistencies, and suggestions. Run it from the toolbar AI tab, the context sidebar, or the command palette (**Novalist: Analyse chapter with AI**).
+
+### Analysis Modes
+
+| Mode | Behavior |
+|---|---|
+| **Per paragraph** | Splits the chapter into paragraphs and analyses each one individually. Supports incremental caching — unchanged paragraphs reuse previous results on re-analysis. |
+| **Whole chapter** | Sends the entire chapter text as a single prompt. No caching. |
+
+Set the mode in **Settings → Novalist → AI Assistant → Analysis mode**.
+
+### Finding Types
+
+The AI produces three types of findings:
+
+| Type | Description | Editor decoration |
+|---|---|---|
+| **Reference** | Indirect entity mentions — pronouns, relationship terms, nicknames, titles | Solid underline |
+| **Inconsistency** | Contradictions between the chapter text and entity data | Wavy red underline |
+| **Suggestion** | Unregistered entities that could be added to your project | Dashed green underline |
+
+Each finding type can be individually enabled or disabled in settings.
+
+### Analysis Modal
+
+The single-chapter analysis modal shows:
+
+- A **tab bar** to filter by finding type (All / References / Inconsistencies / Suggestions).
+- A **progress indicator** with progress bar and count during analysis.
+- **Finding cards** with a color-coded badge, title, description, excerpt quote, and entity info.
+- **Actions per finding**:
+  - **Insert wikilink** (reference findings) — wraps the first unlinked mention in `[[…]]`.
+  - **Create** (suggestion findings) — opens the matching entity creation modal with name and description pre-filled.
+  - **Dismiss** — removes the finding from the list.
+
+### Editor Highlights
+
+After analysis completes, findings with excerpts are matched to positions in the editor and highlighted inline:
+
+- **Hover** over a highlighted range to see a peek card with the finding details.
+- The peek card includes the same action buttons (Create, Dismiss) as the modal.
+- Highlights update automatically when the document changes.
+
+## Full Story Analysis
+
+Analyse every chapter in sequence. Open it from the toolbar AI tab or the command palette (**Novalist: Analyse full story with AI**).
+
+- Only **inconsistencies** and **suggestions** are checked (references are skipped for performance).
+- A **progress bar** shows overall progress with chapter count, percentage, and ETA.
+- A **Cancel** button lets you abort mid-analysis.
+- Results are grouped by chapter with a summary line showing total inconsistency and suggestion counts.
+
+## AI Chat
+
+An interactive chat sidebar for discussing your novel with the AI. Open it from the toolbar AI tab or the command palette (**Novalist: Open AI chat**).
+
+### Context Awareness
+
+The AI chat automatically has access to:
+
+- **All entity data** — characters, locations, items, and lore entries with their full details, relationships, and custom properties.
+- **Override cascade** — entity data reflects act, chapter, and scene overrides for the currently open chapter.
+- **Chapter text** — the full text of the active chapter, with line numbers for precise editing.
+
+A status bar shows which chapter is providing context. The context updates when you switch files.
+
+### Streaming & Thinking
+
+- Responses are **streamed** token-by-token as the AI generates them.
+- Models that support chain-of-thought reasoning show a **collapsible "Thinking" section** above the response with the model's reasoning process.
+
+### File Editing
+
+The AI can propose direct edits to your chapter text. When the AI suggests changes, they are automatically applied to the file and an "[edits applied]" badge appears in the chat. Edits use a line-range replacement system that references the line numbers shown in the AI's context.
+
+### Session Management
+
+- Conversation history is **persisted** across view opens and Obsidian restarts.
+- Click **Clear chat** to reset the conversation and start fresh. This also clears server-side history when using Copilot.
+- Use the **Stop** button to cancel an in-flight generation.
+
+### Empty State
+
+When no messages exist, the chat shows a prompt explaining that the AI has access to all your entities and the current chapter.
+
+## Context Sidebar Integration
+
+The context sidebar includes an **AI Assistant** section at the bottom when AI is enabled:
+
+- **Auto-analyse toggle** — when active, the chapter is re-analysed automatically 5 seconds after each edit (debounced).
+- **Re-analyse button** — triggers a fresh analysis manually.
+- **Finding tabs** — All (with count) / Inconsistencies (with count) / Suggestions (with count).
+- **Finding cards** — same as the analysis modal, with Create and Dismiss actions.
+
+Reference findings from AI analysis are **merged into the sidebar's entity mention lists** rather than shown as separate cards. Characters, locations, items, and lore entries discovered by the AI appear alongside regex-found mentions.
+
+## Ollama Setup
+
+1. Install [Ollama](https://ollama.com) and pull a model (e.g., `ollama pull llama3`).
+2. Start the Ollama server (it runs on `http://127.0.0.1:11434` by default).
+3. In Novalist settings, enable the AI Assistant, set the provider to **Ollama (local)**, and select your model from the dropdown.
+4. Optionally enable **Auto-manage model** to have Novalist load and unload the model automatically.
+
+The settings panel shows a live **server status** indicator (Online / Offline) and provides **Load model** / **Unload model** buttons for manual GPU memory management.
+
+## GitHub Copilot Setup
+
+1. Install the [Copilot CLI](https://docs.github.com/en/copilot/managing-copilot/configure-personal-settings/using-github-copilot-in-the-command-line) and authenticate.
+2. In Novalist settings, enable the AI Assistant and set the provider to **GitHub Copilot**.
+3. Optionally specify a custom path to the `copilot` executable if it is not on your system PATH.
+4. Optionally select a specific model from the dropdown, or leave it as **(default)**.
+
+The settings panel includes a **Verify** button to check that the Copilot CLI is accessible, and a **Copilot status** indicator showing whether it is ready.
+
+---
+
+**Next:** [[Export]] — Exporting to EPUB, DOCX, and Markdown
