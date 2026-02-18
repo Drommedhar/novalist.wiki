@@ -123,6 +123,10 @@ In Obsidian's **reading/preview mode**, character and location names are automat
 3. Inconsistencies appear as **wavy red underlines** in the editor — hover to see details.
 4. Fix the issue in your text or update the entity data, then dismiss the finding.
 
+### Switching Models on the Fly
+
+Both the AI Chat header and the Context Sidebar's AI section include a **Model** dropdown. Use it to switch between models without opening settings — for example, use a small fast model for routine analysis and a larger model for brainstorming in chat. The selection is saved globally and applies everywhere.
+
 ### Using AI Chat for Brainstorming
 
 1. Open the AI Chat from the toolbar or command palette.

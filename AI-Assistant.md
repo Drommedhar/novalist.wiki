@@ -15,6 +15,17 @@ Two LLM backends are supported:
 
 Select a provider in **Settings → Novalist → AI Assistant → Provider**.
 
+## Visibility
+
+All AI-related UI elements are **hidden when the AI Assistant is disabled** in settings:
+
+- The **AI tab** in the toolbar is not rendered.
+- The **AI Assistant section** in the context sidebar is not rendered.
+- The **AI Chat** view is automatically closed if it was open.
+- The **AI commands** (Analyse chapter, Analyse full story, Open AI chat) are removed from the command palette.
+
+Toggling AI back on restores all elements.
+
 ## Chapter Analysis
 
 Analyse a single chapter for entity references, inconsistencies, and suggestions. Run it from the toolbar AI tab, the context sidebar, or the command palette (**Novalist: Analyse chapter with AI**).
@@ -73,6 +84,15 @@ Analyse every chapter in sequence. Open it from the toolbar AI tab or the comman
 
 An interactive chat sidebar for discussing your novel with the AI. Open it from the toolbar AI tab or the command palette (**Novalist: Open AI chat**).
 
+### Model Selector
+
+The chat header includes an inline **Model** dropdown that mirrors the model setting from the settings page. You can switch models on the fly without leaving the chat:
+
+- **Ollama** — the dropdown lists all models available on the local Ollama server.
+- **GitHub Copilot** — the dropdown lists available Copilot models, plus a **(default)** option.
+
+Changing the model here updates the global setting immediately, so the sidebar AI section and analysis commands also use the new model.
+
 ### Context Awareness
 
 The AI chat automatically has access to:
@@ -106,6 +126,7 @@ When no messages exist, the chat shows a prompt explaining that the AI has acces
 
 The context sidebar includes an **AI Assistant** section at the bottom when AI is enabled:
 
+- **Model selector** — a dropdown identical to the one in AI Chat, letting you switch models without opening settings.
 - **Auto-analyse toggle** — when active, the chapter is re-analysed automatically 5 seconds after each edit (debounced).
 - **Re-analyse button** — triggers a fresh analysis manually.
 - **Finding tabs** — All (with count) / Inconsistencies (with count) / Suggestions (with count).
