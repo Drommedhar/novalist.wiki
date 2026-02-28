@@ -106,6 +106,20 @@ Use cases:
 - **Edit Source** switches to the raw Markdown editor.
 - **Renaming** a character in the sheet automatically renames the underlying file.
 
+## Migrating Family Groups from Relationships
+
+If you set up character relationships (e.g., Mother, Father, Schwester) before the group field was introduced, you can auto-populate family groups from those relationships.
+
+Run **Settings → Folder structure → Auto-assign family groups → Run migration** or use the command palette (**Novalist: Migrate character family groups from relationships**).
+
+The migration:
+- Scans every character’s relationship labels for family terms in English and German (mother, mom, mum, father, dad, vater, sohn, tochter, schwester, bruder, etc. — a full list is built-in).
+- Groups connected characters into family clusters using a union-find algorithm.
+- For each cluster, determines the family name from the most common surname or existing group label in that cluster.
+- Assigns that family name as the **group** field for every character in the cluster that does not already have a group.
+
+Only characters with no existing group are modified. Running the migration multiple times is safe.
+
 ---
 
 **Next:** [[Locations]] — Creating locations and the location sheet

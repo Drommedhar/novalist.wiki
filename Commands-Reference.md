@@ -66,6 +66,12 @@ All Novalist commands are available through the Obsidian command palette (`Ctrl/
 | Validate story | Run the full rule-based validator across the project and open the findings modal |
 | Validate chapter | Run the validator on the active chapter only (available on chapter files) |
 
+## Maintenance
+
+| Command | Description |
+|---|---|
+| Migrate character family groups from relationships | Scan all character relationship labels for family terms (English and German) and auto-populate the group field for characters not yet assigned to a group |
+
 ## Notes
 
 - **Add new scene** requires a chapter file to be open in the editor.

@@ -20,6 +20,7 @@ These settings define the subfolder names used within each project folder.
 |---|---|---|
 | Project path | Root vault folder for the novel project | `NovelProject` |
 | Character folder | Subfolder name for character files | `Characters` |
+| Auto-assign family groups | Button that scans relationship labels for family terms (EN/DE) and auto-populates the group field for characters with no group set. See [[Characters]] for details. | — |
 | Location folder | Subfolder name for location files | `Locations` |
 | Item folder | Subfolder name for item/artifact files | `Items` |
 | Lore folder | Subfolder name for lore/encyclopedia files | `Lore` |
