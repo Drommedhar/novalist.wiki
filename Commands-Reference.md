@@ -59,6 +59,13 @@ All Novalist commands are available through the Obsidian command palette (`Ctrl/
 | Analyse full story with AI | Run AI analysis across all chapters sequentially |
 | Open AI chat | Open the interactive AI chat sidebar |
 
+## Story Validator
+
+| Command | Description |
+|---|---|
+| Validate story | Run the full rule-based validator across the project and open the findings modal |
+| Validate chapter | Run the validator on the active chapter only (available on chapter files) |
+
 ## Notes
 
 - **Add new scene** requires a chapter file to be open in the editor.

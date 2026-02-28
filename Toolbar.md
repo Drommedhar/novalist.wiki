@@ -26,6 +26,7 @@ The toolbar is organized into three groups:
 | Plot Board | Opens the Plot Board |
 | Gallery | Opens the Image Gallery |
 | Export | Opens the Export view |
+| Validate | Opens the Story Validator modal |
 
 ### Status Group
 

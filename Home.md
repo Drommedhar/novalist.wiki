@@ -28,6 +28,8 @@
 
 ### Writing Tools
 - [[Context Sidebar]] — Chapter-aware reference panel
+- [[Scene Analysis]] — Automatic scene metadata detection (POV, emotion, intensity, conflict, tags)
+- [[Story Validator]] — Rule-based plot consistency and pacing checker
 - [[Character Map]] — Interactive relationship graph
 - [[Image Gallery]] — Central view for browsing project images
 - [[Inline Annotations]] — Google Docs-style comment threads

@@ -89,4 +89,4 @@ This provides convenient access to creation functions while reviewing your chapt
 
 ---
 
-**Next:** [[Character Map]] — Interactive relationship graph
+**Next:** [[Scene Analysis]] — Automatic scene metadata detection
