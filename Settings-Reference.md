@@ -40,6 +40,7 @@ See [[Smart Quotes]] for details on available presets.
 | Setting | Description | Default |
 |---|---|---|
 | Book paragraph spacing | Adds printed-book-style spacing between paragraphs in edit mode | Off |
+| Enable chapter notes panel | Show a notes/outline panel on the left side of the editor for chapter files. See [[Chapter Notes Panel]]. | On |
 
 ## Annotations
 

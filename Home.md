@@ -31,6 +31,7 @@
 - [[Character Map]] — Interactive relationship graph
 - [[Image Gallery]] — Central view for browsing project images
 - [[Inline Annotations]] — Google Docs-style comment threads
+- [[Chapter Notes Panel]] — Left-side notes and outline panel for writing alongside chapter headings
 - [[Focus Peek]] — Hover cards for characters and locations
 - [[Statistics Panel]] — Real-time writing metrics and goal tracking
 - [[Smart Quotes]] — Automatic typographic replacements

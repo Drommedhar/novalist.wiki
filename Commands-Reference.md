@@ -23,6 +23,14 @@ All Novalist commands are available through the Obsidian command palette (`Ctrl/
 | Snapshot chapter | Save a named snapshot of the current chapter |
 | View chapter snapshots | List, compare, restore, or delete snapshots for the current chapter |
 
+## Writing Tools
+
+| Command | Description |
+|---|---|
+| Toggle chapter notes panel | Show or hide the chapter notes panel in the left editor margin |
+| Move chapter content to notes | Extract prose from the current chapter into the notes panel, leaving only headings in the file |
+| Move all chapter content to notes | Run the same extraction for every chapter in the project |
+
 ## Views
 
 | Command | Description |
