@@ -15,6 +15,7 @@ Focus Peek displays inline detail cards when you hover over character or locatio
 - Portrait / first image
 - Name and surname
 - Role and gender
+- **Group** pill (shown when a group is assigned)
 - Age (computed from birthdate if applicable)
 - Physical attributes (eyes, hair, height, build, skin, distinguishing features)
 - Relationships
@@ -24,6 +25,8 @@ Focus Peek displays inline detail cards when you hover over character or locatio
 
 - First image
 - Name and type
+- **Parent location** pill (shown when the location has a parent)
+- **Sub-location count** pill (shown when the location has children)
 - Description
 - Custom properties
 

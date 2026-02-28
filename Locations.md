@@ -16,6 +16,7 @@ The creation modal asks for:
 |---|---|
 | Name | Location name (required) |
 | Description | Brief description (optional) |
+| Parent | Another location to nest this one under (optional; the hierarchy is reflected in the explorer tree) |
 | Template | Which template to use (if multiple exist) |
 | Add to World Bible | Toggle to place in the shared folder |
 
@@ -29,6 +30,7 @@ Clicking a location in the explorer (or running **Novalist: Open location sheet 
 |---|---|
 | Name | Location name |
 | Type | Category (e.g., City, Building, Forest, Ship) |
+| Parent | Another location that this location belongs to. Builds the tree hierarchy shown in the explorer. Autocomplete suggests existing locations; cycle detection prevents invalid chains. |
 | Description | Free-text description of the location |
 
 ### Images

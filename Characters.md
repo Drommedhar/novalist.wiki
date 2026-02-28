@@ -32,6 +32,7 @@ Clicking a character in the explorer (or running **Novalist: Open character shee
 | Gender | Free-text gender field |
 | Age | Age or birthdate (depends on template age mode) |
 | Role | Story role (Protagonist, Antagonist, Love Interest, etc.) |
+| Group | Freeform label for family, faction, or any grouping. Used as the clustering key in the Character Map and in the explorer’s Group mode. |
 
 When the template's age mode is set to **Date (Birthdate)**, the age field becomes a date picker. The character's computed age is displayed relative to the current chapter's or scene's date, using the configured interval unit (years, months, or days).
 
