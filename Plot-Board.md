@@ -85,4 +85,4 @@ Right-click a card → **Open chapter** to navigate directly to the chapter file
 
 ---
 
-**Next:** [[Plotlines View]] — Lane and subway map view for tracking story threads
+**Next:** [[Context Sidebar]] — Chapter-aware reference panel
