@@ -165,6 +165,26 @@ Open any chapter and look at the **Mention Frequency** section in the Context Si
 
 When you paste or drop an image into a project file, Novalist automatically moves it to your configured `Images/` folder. It handles name collisions and preserves link integrity, keeping your project folder tidy.
 
+## Plotting with Tags and the Plotlines View
+
+Use `#tags` in your scene metadata to mark which story threads run through each scene. The [[Scene Analysis]] extension picks these up automatically as you write. Once you have a few tags in place:
+
+1. Open the **Plotlines View** and click **Sync from tags** to register all discovered tags as named plotlines.
+2. Rename the plotline entries to readable names (e.g. `#main_plot` → "Main Plot").
+3. Assign colors so each thread is visually distinct.
+4. Switch to **Subway Map** mode for a bird's-eye view of how plotlines thread through the manuscript. Use pan and zoom to explore dense sections.
+
+## Tracking Beat Structure with the Plot Grid
+
+After you have plotlines set up, open the **Plot Grid** to assign narrative beats to specific scene × plotline intersections:
+
+1. Click a colored-dot cell (tag present, no beat) to open the cell editor.
+2. Choose the beat stage (Setup, Rising, Climax, Falling, Resolution) and add an optional note.
+3. Use the beat badges to verify that each plotline follows a satisfying arc across the manuscript.
+4. Right-click cells for quick clear operations without opening the full editor.
+
+Collapse act groups to focus on one section at a time. Switch to **Compact** density for an overview of the whole story.
+
 ---
 
 **Back to:** [[Home]]

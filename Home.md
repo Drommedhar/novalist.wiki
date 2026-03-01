@@ -25,6 +25,8 @@
 - [[Chapters, Scenes, and Acts]] — Organizing your manuscript with chapters, scenes, and acts
 - [[Chapter Snapshots]] — Versioning chapters before rewrites with side-by-side comparison
 - [[Plot Board]] — Visual story-mapping with board and table views
+- [[Plotlines View]] — Lane and subway map view for tracking story threads by tag
+- [[Plot Grid]] — Scene × plotline matrix for beat and note tracking
 
 ### Writing Tools
 - [[Context Sidebar]] — Chapter-aware reference panel
