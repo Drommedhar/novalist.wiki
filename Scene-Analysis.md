@@ -8,7 +8,7 @@ Novalist automatically derives metadata for every scene without requiring any da
 
 The most-likely point-of-view character, detected by comparing the density of first-person pronouns against named character mentions. If first-person pronouns dominate, the POV is flagged as _first-person narrator_. Otherwise the most-frequently-mentioned character is returned.
 
-The source badge next to the value shows **Auto** (computed) or **Manual** (overridden by you).
+The source badge next to the value shows **Auto** (computed), **AI** (determined by the AI Assistant), or **Manual** (overridden by you). See [[AI Assistant#Scene Stats Detection]] for how AI-detected values work.
 
 ### Emotion
 
@@ -71,7 +71,9 @@ Inline hashtags present in the scene text (`#tag`) are extracted and displayed a
 
 Any computed value can be overridden for a specific scene. Click the value label in the Context Sidebar to open the override input. Overrides are stored per-scene in the project data and survive file renames. The source badge changes to **Manual** to indicate an override is active.
 
-To clear an override and revert to the computed value, click the **Reset** option next to the overridden field.
+AI-detected values use the same override mechanism but are saved separately with an **(ai)** badge. The priority order is **Manual > AI > Auto**.
+
+To clear an override and revert to the computed value, click the **Reset** option next to the overridden field. Resetting clears both manual and AI overrides for that field.
 
 ## Where It Appears
 

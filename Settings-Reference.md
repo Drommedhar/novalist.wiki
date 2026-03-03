@@ -124,6 +124,7 @@ Role and gender colors appear in the explorer badges, character map nodes, and o
 | Check references | Detect indirect entity mentions (pronouns, nicknames, relationship terms) | On |
 | Check inconsistencies | Detect contradictions between text and entity data | On |
 | Check suggestions | Detect unregistered entities that could be added | On |
+| Check scene stats | Detect scene-level metadata (POV, Emotion, Intensity, Conflict) and save as AI overrides | On |
 
 See [[AI Assistant]] for details on setting up each provider.
 

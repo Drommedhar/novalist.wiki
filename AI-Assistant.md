@@ -64,6 +64,25 @@ The single-chapter analysis modal shows:
   - **Create** (suggestion findings) — opens the matching entity creation modal with name and description pre-filled.
   - **Dismiss** — removes the finding from the list.
 
+### Scene Stats Detection
+
+When analysing a scene (a `## heading` block inside a chapter), the AI can also determine scene-level metadata:
+
+- **POV** — the point-of-view character for the scene.
+- **Emotion** — the dominant emotional tone (one of the 15 predefined emotions; see [[Scene Analysis]]).
+- **Intensity** — narrative intensity from −10 to +10.
+- **Conflict** — a short description of the central conflict or tension.
+
+Detected values are saved as **AI overrides** and appear in the [[Scene Analysis]] panel with an **(ai)** source badge. They sit between manual overrides and auto-detected values in priority:
+
+1. **Manual** — always wins if set.
+2. **AI** — used when no manual override exists.
+3. **Auto** — fallback heuristic detection.
+
+Resetting a field clears both the manual and AI overrides, reverting to auto-detection.
+
+This check can be toggled independently via **Settings → Novalist → AI Assistant → Check scene stats**.
+
 ### Editor Highlights
 
 After analysis completes, findings with excerpts are matched to positions in the editor and highlighted inline:
