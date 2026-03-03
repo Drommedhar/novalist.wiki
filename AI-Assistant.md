@@ -157,13 +157,14 @@ The settings panel includes a **Verify** button to check that the Copilot CLI is
 ## llama.cpp Setup
 
 1. Download and build [llama.cpp](https://github.com/ggml-org/llama.cpp), or grab a pre-built release.
-2. Start the server with a model loaded, e.g. `llama-server -m model.gguf`. The server listens on `http://127.0.0.1:8080` by default.
-3. In Novalist settings, enable the AI Assistant and set the provider to **llama.cpp (local)**.
-4. Set the **Base URL** to your server address (default `http://127.0.0.1:8080`).
-5. Optionally set the **Executable path** so Novalist can verify the binary exists.
-6. Optionally enter a **Model name** if the server hosts multiple models or you want to target a specific one. This is a free-text field since the server does not expose a model list.
+2. In Novalist settings, enable the AI Assistant and set the provider to **llama.cpp (local)**.
+3. Set the **Base URL** to your server address (default `http://127.0.0.1:8080`).
+4. Set the **Executable path** to the `llama-server` binary (e.g. `C:\llama.cpp\build\bin\llama-server.exe`).
+5. Enter **Server arguments** — at minimum `-m /path/to/model.gguf`. The `--host` and `--port` flags are derived from the base URL automatically, so you don't need to include them unless you want to override them. Other flags like `--ctx-size`, `--gpu-layers`, etc. can be added here.
+6. Optionally enable **Auto-start server** to have Novalist launch the server automatically on plugin load and shut it down on close.
+7. Optionally enter a **Model name** if the server hosts multiple models or you want to target a specific one. This is a free-text field since the server does not expose a model list.
 
-The settings panel shows a **server status** indicator (Online / Offline) and a **Verify** button that checks the server's `/health` endpoint.
+The settings panel shows a **server status** indicator (Online / Offline), **Start server** / **Stop server** buttons for manual process management, and a **Verify** button that checks the server's `/health` endpoint.
 
 ---
 

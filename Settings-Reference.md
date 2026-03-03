@@ -112,7 +112,9 @@ Role and gender colors appear in the explorer badges, character map nodes, and o
 | Setting | Description | Default |
 |---|---|---|
 | Base URL | llama.cpp server address | `http://127.0.0.1:8080` |
-| Executable path | Path to the llama.cpp server binary (for availability verification) | _(empty)_ |
+| Executable path | Path to the llama.cpp server binary | _(empty)_ |
+| Server arguments | Command-line arguments for the server (e.g. `-m /path/to/model.gguf --ctx-size 4096`). `--host` and `--port` are derived from the base URL automatically. | _(empty)_ |
+| Auto-start server | Start the server on plugin load and stop it on close | Off |
 | Model | Model name to request (free-text; leave empty to use the server's loaded model) | _(empty)_ |
 
 ### Analysis Checks
