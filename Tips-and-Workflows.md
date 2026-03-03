@@ -114,6 +114,7 @@ In Obsidian's **reading/preview mode**, character and location names are automat
 2. Choose your provider:
    - **Ollama**: install [Ollama](https://ollama.com), pull a model (`ollama pull llama3`), and select it in the model dropdown.
    - **GitHub Copilot**: install the Copilot CLI and verify it in settings.
+   - **llama.cpp**: start the llama.cpp server with a model loaded and set the base URL in settings.
 3. Open a chapter and click the **AI Analyse** button in the toolbar, or use the **Re-analyse** button in the context sidebar.
 
 ### Catching Inconsistencies Early

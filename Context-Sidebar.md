@@ -65,7 +65,7 @@ The graph is read-only and updates whenever you open a different chapter or the 
 
 When the AI Assistant is enabled in settings, the sidebar includes an **AI Assistant** section at the bottom. The entire section is hidden when AI is disabled.
 
-- **Model selector** — an inline dropdown to switch the active LLM model without leaving the sidebar. Lists Ollama models or Copilot models depending on the selected provider. Changes apply globally.
+- **Model selector** — an inline dropdown to switch the active LLM model without leaving the sidebar. Lists Ollama models, Copilot models, or the configured llama.cpp model depending on the selected provider. Changes apply globally.
 - **Auto-analyse toggle** — when active, the chapter is re-analysed automatically 5 seconds after each edit (debounced). Unchanged paragraphs reuse cached results for faster incremental analysis.
 - **Re-analyse button** — triggers a fresh analysis, clearing all paragraph caches.
 - **Finding tabs** — All (with count) / Inconsistencies (with count) / Suggestions (with count).

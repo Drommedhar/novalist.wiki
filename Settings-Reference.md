@@ -89,7 +89,7 @@ Role and gender colors appear in the explorer badges, character map nodes, and o
 | Setting | Description | Default |
 |---|---|---|
 | Enable AI Assistant | Master toggle for all AI features | Off |
-| Provider | LLM backend — `Ollama (local)` or `GitHub Copilot` | `Ollama (local)` |
+| Provider | LLM backend — `Ollama (local)`, `GitHub Copilot`, or `llama.cpp (local)` | `Ollama (local)` |
 | Analysis mode | `Per paragraph` (incremental caching) or `Whole chapter` (single prompt) | `Per paragraph` |
 
 ### Ollama Settings
@@ -106,6 +106,14 @@ Role and gender colors appear in the explorer badges, character map nodes, and o
 |---|---|---|
 | Copilot CLI path | Path to the `copilot` executable | `copilot` |
 | Copilot model | Model to use (leave empty for default) | _(default)_ |
+
+### llama.cpp Settings
+
+| Setting | Description | Default |
+|---|---|---|
+| Base URL | llama.cpp server address | `http://127.0.0.1:8080` |
+| Executable path | Path to the llama.cpp server binary (for availability verification) | _(empty)_ |
+| Model | Model name to request (free-text; leave empty to use the server's loaded model) | _(empty)_ |
 
 ### Analysis Checks
 

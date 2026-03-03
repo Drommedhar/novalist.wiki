@@ -6,12 +6,13 @@ Novalist integrates with local and cloud LLMs to provide chapter analysis, entit
 
 ## Providers
 
-Two LLM backends are supported:
+Three LLM backends are supported:
 
 | Provider | Description |
 |---|---|
 | **Ollama (local)** | Connects to a local [Ollama](https://ollama.com) server via HTTP. Models run entirely on your machine. |
 | **GitHub Copilot** | Uses the Copilot CLI over the Agent Client Protocol (ACP). Requires a GitHub Copilot subscription and the `copilot` CLI installed. |
+| **llama.cpp (local)** | Connects to a local [llama.cpp](https://github.com/ggml-org/llama.cpp) server via its OpenAI-compatible HTTP API. Models run entirely on your machine. |
 
 Select a provider in **Settings → Novalist → AI Assistant → Provider**.
 
@@ -90,6 +91,7 @@ The chat header includes an inline **Model** dropdown that mirrors the model set
 
 - **Ollama** — the dropdown lists all models available on the local Ollama server.
 - **GitHub Copilot** — the dropdown lists available Copilot models, plus a **(default)** option.
+- **llama.cpp** — shows the configured model name. Change it in settings since the server does not expose a model list.
 
 Changing the model here updates the global setting immediately, so the sidebar AI section and analysis commands also use the new model.
 
@@ -151,6 +153,17 @@ The settings panel shows a live **server status** indicator (Online / Offline) a
 4. Optionally select a specific model from the dropdown, or leave it as **(default)**.
 
 The settings panel includes a **Verify** button to check that the Copilot CLI is accessible, and a **Copilot status** indicator showing whether it is ready.
+
+## llama.cpp Setup
+
+1. Download and build [llama.cpp](https://github.com/ggml-org/llama.cpp), or grab a pre-built release.
+2. Start the server with a model loaded, e.g. `llama-server -m model.gguf`. The server listens on `http://127.0.0.1:8080` by default.
+3. In Novalist settings, enable the AI Assistant and set the provider to **llama.cpp (local)**.
+4. Set the **Base URL** to your server address (default `http://127.0.0.1:8080`).
+5. Optionally set the **Executable path** so Novalist can verify the binary exists.
+6. Optionally enter a **Model name** if the server hosts multiple models or you want to target a specific one. This is a free-text field since the server does not expose a model list.
+
+The settings panel shows a **server status** indicator (Online / Offline) and a **Verify** button that checks the server's `/health` endpoint.
 
 ---
 
