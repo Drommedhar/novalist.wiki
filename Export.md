@@ -64,4 +64,4 @@ A single Markdown file containing all selected chapters concatenated in order, s
 
 ---
 
-**Next:** [[Settings Reference]] — Complete list of all configurable settings
+**Next:** [[StoryLine Compatibility]] — Interoperability with the StoryLine plugin

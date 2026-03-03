@@ -45,6 +45,9 @@
 ### Output
 - [[Export]] — Exporting to EPUB, DOCX, and Markdown
 
+### Compatibility
+- [[StoryLine Compatibility]] — Interoperability with the StoryLine plugin and how the data bridge works
+
 ### Reference
 - [[Settings Reference]] — Complete list of all configurable settings
 - [[Commands Reference]] — All command-palette entries

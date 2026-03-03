@@ -147,6 +147,16 @@ Both the AI Chat header and the Context Sidebar's AI section include a **Model**
 
 After analysis, reference findings identify places where characters are mentioned indirectly (e.g., "his wife", "the old man", "Captain"). Click **Insert wikilink** to convert these into proper `[[Character Name]]` links, improving your manuscript's cross-referencing.
 
+## Using Novalist and StoryLine Together
+
+Novalist and [StoryLine](https://github.com/PixeroJan/obsidian-storyline) share the same data format. With both plugins installed:
+
+1. Use **Novalist** for character sheet management, chapter overrides, entity templates, AI analysis, inline annotations, items, lore, and export.
+2. Use **StoryLine** for the corkboard, Kanban board, subway-map plotlines, and timeline views.
+3. Edits in either plugin update the same underlying files — switch freely between them.
+
+StoryLine preserves all `novalist_`-prefixed frontmatter fields it does not recognize, so round-tripping is safe. See [[StoryLine Compatibility]] for full details on shared formats and Novalist-only extensions.
+
 ## Finding Entities by Property
 
 Use the **property filter** in the Characters or Locations tab of the Explorer to search across all entity files:
