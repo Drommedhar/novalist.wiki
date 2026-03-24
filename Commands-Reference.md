@@ -39,6 +39,8 @@ All Novalist commands are available through the Obsidian command palette (`Ctrl/
 | Open context sidebar | Open the chapter context sidebar |
 | Open character map | Open the interactive relationship graph |
 | Open plot board | Open the plot planning board |
+| Open dashboard | Open the writing dashboard |
+| Open timeline view | Open the timeline workspace |
 | Export novel | Open the export view |
 
 ## Sheet Views

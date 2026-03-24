@@ -85,4 +85,4 @@ Right-click a card → **Open chapter** to navigate directly to the chapter file
 
 ---
 
-**Next:** [[Context Sidebar]] — Chapter-aware reference panel
+**Next:** [[Timeline]] — Chronological view of acts, chapters, scenes, and manual events

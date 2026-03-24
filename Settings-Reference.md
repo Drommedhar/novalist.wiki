@@ -57,6 +57,7 @@ See [[Inline Annotations]] for details.
 |---|---|---|
 | Daily word goal | Target number of words to write per day | 1,000 |
 | Project word goal | Target total word count for the entire novel | 50,000 |
+| Project deadline | Optional manuscript deadline used by dashboard goal tracking | _(empty)_ |
 
 See [[Statistics Panel]] for details on goal tracking.
 
@@ -89,16 +90,22 @@ Role and gender colors appear in the explorer badges, character map nodes, and o
 | Setting | Description | Default |
 |---|---|---|
 | Enable AI Assistant | Master toggle for all AI features | Off |
-| Provider | LLM backend — `Ollama (local)`, `GitHub Copilot`, or `llama.cpp (local)` | `Ollama (local)` |
-| Analysis mode | `Per paragraph` (incremental caching) or `Whole chapter` (single prompt) | `Per paragraph` |
+| Provider | LLM backend — `LM Studio (local)` or `GitHub Copilot` | `LM Studio (local)` |
+| Analysis mode | `Per paragraph` (incremental caching) or `Whole chapter` (single prompt) | `Whole chapter` |
 
-### Ollama Settings
+### LM Studio Settings
 
 | Setting | Description | Default |
 |---|---|---|
-| Server URL | Ollama API server address | `http://127.0.0.1:11434` |
-| Model | Model to use for analysis and chat (auto-populated from server) | _(none)_ |
-| Auto-manage model | Automatically load/unload the model when Novalist starts and stops | On |
+| LM Studio server URL | LM Studio API server address | `http://localhost:1234` |
+| LM Studio API token | Optional bearer token for authenticated LM Studio instances | _(empty)_ |
+| LM Studio model | Model to use for analysis and chat (auto-populated from server) | _(none)_ |
+| Temperature | Controls output randomness | `0.7` |
+| Context length | Context window size; `0` uses the server default | `0` |
+| Top P | Nucleus sampling threshold | `0.9` |
+| Min P | Minimum probability threshold for token filtering | `0.05` |
+| Frequency penalty | Reduces repetition in generated output | `1.1` |
+| Repeat last N | Number of recent tokens checked for repetition | `64` |
 
 ### GitHub Copilot Settings
 
@@ -107,24 +114,16 @@ Role and gender colors appear in the explorer badges, character map nodes, and o
 | Copilot CLI path | Path to the `copilot` executable | `copilot` |
 | Copilot model | Model to use (leave empty for default) | _(default)_ |
 
-### llama.cpp Settings
-
-| Setting | Description | Default |
-|---|---|---|
-| Base URL | llama.cpp server address | `http://127.0.0.1:8080` |
-| Executable path | Path to the llama.cpp server binary | _(empty)_ |
-| Server arguments | Command-line arguments for the server (e.g. `-m /path/to/model.gguf --ctx-size 4096`). `--host` and `--port` are derived from the base URL automatically. | _(empty)_ |
-| Auto-start server | Start the server on plugin load and stop it on close | Off |
-| Model | Model name to request (free-text; leave empty to use the server's loaded model) | _(empty)_ |
-
 ### Analysis Checks
 
 | Setting | Description | Default |
 |---|---|---|
 | Check references | Detect indirect entity mentions (pronouns, nicknames, relationship terms) | On |
+| AI-only references | Disable the built-in regex scanner and rely on AI for all entity reference detection | Off |
 | Check inconsistencies | Detect contradictions between text and entity data | On |
 | Check suggestions | Detect unregistered entities that could be added | On |
 | Check scene stats | Detect scene-level metadata (POV, Emotion, Intensity, Conflict) and save as AI overrides | On |
+| System prompt | Custom AI system prompt override. Leave empty to use the built-in default prompt. | Built-in default |
 
 See [[AI Assistant]] for details on setting up each provider.
 

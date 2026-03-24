@@ -112,9 +112,8 @@ In Obsidian's **reading/preview mode**, character and location names are automat
 
 1. Enable the AI Assistant in **Settings → Novalist → AI Assistant**.
 2. Choose your provider:
-   - **Ollama**: install [Ollama](https://ollama.com), pull a model (`ollama pull llama3`), and select it in the model dropdown.
+   - **LM Studio**: start an LM Studio server, verify the server URL, refresh the model list, and select the model in Novalist.
    - **GitHub Copilot**: install the Copilot CLI and verify it in settings.
-   - **llama.cpp**: start the llama.cpp server with a model loaded and set the base URL in settings.
 3. Open a chapter and click the **AI Analyse** button in the toolbar, or use the **Re-analyse** button in the context sidebar.
 
 ### Catching Inconsistencies Early
@@ -143,19 +142,16 @@ Both the AI Chat header and the Context Sidebar's AI section include a **Model**
 3. Review findings grouped by chapter in the results modal.
 4. Click **Create** on suggestion findings to add missing entities directly from the results.
 
+### Cross-Story Consistency Review
+
+1. Open the toolbar's **AI: Consistency Check** action.
+2. Novalist sends the full manuscript and cached findings in one request.
+3. Review the stored result for cross-chapter contradictions the per-chapter scan can miss.
+4. Re-run it after major structural revisions.
+
 ### Discovering Unlinked References
 
 After analysis, reference findings identify places where characters are mentioned indirectly (e.g., "his wife", "the old man", "Captain"). Click **Insert wikilink** to convert these into proper `[[Character Name]]` links, improving your manuscript's cross-referencing.
-
-## Using Novalist and StoryLine Together
-
-Novalist and [StoryLine](https://github.com/PixeroJan/obsidian-storyline) share the same data format. With both plugins installed:
-
-1. Use **Novalist** for character sheet management, chapter overrides, entity templates, AI analysis, inline annotations, items, lore, and export.
-2. Use **StoryLine** for the corkboard, Kanban board, subway-map plotlines, and timeline views.
-3. Edits in either plugin update the same underlying files — switch freely between them.
-
-StoryLine preserves all `novalist_`-prefixed frontmatter fields it does not recognize, so round-tripping is safe. See [[StoryLine Compatibility]] for full details on shared formats and Novalist-only extensions.
 
 ## Finding Entities by Property
 

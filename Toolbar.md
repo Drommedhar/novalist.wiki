@@ -24,8 +24,11 @@ The toolbar is organized into three groups:
 | Sidebar | Opens the Context Sidebar |
 | Map | Opens the Character Map |
 | Plot Board | Opens the Plot Board |
-| Gallery | Opens the Image Gallery |
 | Export | Opens the Export view |
+| Gallery | Opens the Image Gallery |
+| Dashboard | Opens the writing dashboard |
+| Timeline | Opens the timeline workspace |
+| Chapter Notes | Toggles the chapter notes panel |
 | Validate | Opens the Story Validator modal |
 
 ### Status Group
@@ -42,8 +45,9 @@ The AI group is **only visible** when the AI Assistant is enabled in settings.
 
 | Button | Action |
 |---|---|
-| AI Analyse | Run AI analysis on the current chapter |
-| Full Story | Run AI analysis across all chapters |
+| AI: Chapter Review | Run AI analysis on the current chapter |
+| AI: Story Review | Run AI analysis across all chapters sequentially |
+| AI: Consistency Check | Run a single cross-story review across the full manuscript |
 | Chat | Open the AI Chat sidebar |
 
 See [[AI Assistant]] for details on each feature.

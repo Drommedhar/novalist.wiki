@@ -76,4 +76,4 @@ Novalist tracks how many words you write each day:
 
 ---
 
-**Next:** [[Smart Quotes]] — Automatic typographic replacements
+**Next:** [[Dashboard]] — Writing progress, goals, and story health

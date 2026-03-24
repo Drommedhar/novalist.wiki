@@ -1,6 +1,6 @@
 # Novalist — User Manual
 
-**Novalist** is a comprehensive novel-writing environment for [Obsidian](https://obsidian.md). It turns your vault into a full-featured writing workspace with structured character and location management, an interactive relationship map, a plot board, inline annotations, real-time statistics, multi-project support, a shared World Bible, and multi-format export — all without leaving Obsidian.
+**Novalist** is a comprehensive novel-writing environment for [Obsidian](https://obsidian.md). It turns your vault into a full-featured writing workspace with structured character and location management, an interactive relationship map, a plot board, a timeline, a writing dashboard, inline annotations, real-time statistics, multi-project support, a shared World Bible, and multi-format export — all without leaving Obsidian.
 
 ---
 
@@ -25,11 +25,13 @@
 - [[Chapters, Scenes, and Acts]] — Organizing your manuscript with chapters, scenes, and acts
 - [[Chapter Snapshots]] — Versioning chapters before rewrites with side-by-side comparison
 - [[Plot Board]] — Visual story-mapping with board and table views
+- [[Timeline]] — Chronological view of acts, chapters, scenes, and manual events
 
 ### Writing Tools
 - [[Context Sidebar]] — Chapter-aware reference panel
 - [[Scene Analysis]] — Automatic scene metadata detection (POV, emotion, intensity, conflict, tags)
 - [[Story Validator]] — Rule-based plot consistency and pacing checker
+- [[Dashboard]] — Writing progress, goals, recent files, and story health in one view
 - [[Character Map]] — Interactive relationship graph
 - [[Image Gallery]] — Central view for browsing project images
 - [[Inline Annotations]] — Google Docs-style comment threads
@@ -40,13 +42,10 @@
 - [[Toolbar]] — One-click access to all major actions
 
 ### AI
-- [[AI Assistant]] — Chapter analysis, consistency checking, entity detection, and interactive writing chat powered by Ollama, GitHub Copilot, or llama.cpp
+- [[AI Assistant]] — Chapter analysis, consistency checking, entity detection, and interactive writing chat powered by LM Studio or GitHub Copilot
 
 ### Output
 - [[Export]] — Exporting to EPUB, DOCX, and Markdown
-
-### Compatibility
-- [[StoryLine Compatibility]] — Interoperability with the StoryLine plugin and how the data bridge works
 
 ### Reference
 - [[Settings Reference]] — Complete list of all configurable settings
